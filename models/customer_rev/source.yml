@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: landing              # this is the source() name you will use in models
+    database: SLEEKMART_OMS_DEV
+    schema: DBT_STHOTA
+
+    tables:
+      - name: customers           # this is the table name you use in source()
+        identifier: CUSTOMERS     # real table name in Snowflake
+
+      - name: orders
+        identifier: ORDERS
+
+      - name: orderitems
+        identifier: ORDERITEMS
+   
